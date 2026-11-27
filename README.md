@@ -67,7 +67,7 @@ A modern CRM platform built using ASP.NET Core, Angular, Clean Architecture, CQR
 *   **Master's Degree in Computer Science**
 *   **Professional Certification (In Progress)**: 
     *   **AZ-900: Microsoft Azure Fundamentals** (Currently preparing)
-    *   **TCF (Test de connaissance du français)** (Currently preparing)
+*   **TCF (Test de connaissance du français)**  : B2 Level Sep 2026
 *   **English Language Proficiency**: IELTS General Training (B2 Level, Jan 2026)
 
 ### 🌍 Open to Opportunities
